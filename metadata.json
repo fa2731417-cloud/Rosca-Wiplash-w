@@ -1,0 +1,6 @@
+{
+  "name": "Rosca Wiplash",
+  "description": "Una rosca de reyes virtual interactiva donde al partir cada pedazo aparece un integrante de Wiplash, con música festiva y efectos especiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
